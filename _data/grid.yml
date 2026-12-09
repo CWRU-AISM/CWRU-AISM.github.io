@@ -41,7 +41,20 @@
   still: true
   title: Machinery fault simulator for predictive maintenance
   url: /research/#maintenance
-- file: ded_beads
+- file: five-axis-machining
+  title: Five-axis machining of turbine blades
+  url: /research/#sensing
+
+- file: turbine blades-2
   still: true
-  title: Deposited beads and walls from wire-laser DED
+  title: Hybrid DED-milling manufactured parts
+  url: /research/#sensing
+- file: highspeed camera
+  title: Material transfer dynamics in laser-wire DED
+  url: /research/#sensing
+- file: laser-scanning
+  title: Laser scanning for geometric characterization
+  url: /research/#sensing
+- file: FEA_temperature
+  title: Transient thermal simulation of DED
   url: /research/#sensing
