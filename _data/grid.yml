@@ -33,10 +33,9 @@
 - file: triangulang
   title: TrianguLang, pose-free 3D localization
   url: https://cwru-aism.github.io/triangulang/
-- file: weld_specimen
-  still: true
-  title: Weld specimen for quality prediction
-  url: /research/#quality
+- file: edgesense
+  title: EdgeSense AI demonstration
+  url: https://edgesense-ai.org/#edge
 - file: motor_rig
   still: true
   title: Machinery fault simulator for predictive maintenance
